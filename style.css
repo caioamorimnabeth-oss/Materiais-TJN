@@ -1,0 +1,147 @@
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+.topo{
+background:#000;
+color:#d4af37;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #d4af37;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{
+color:#d4af37;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+nav a:hover{
+color:white;
+text-shadow:0 0 10px #d4af37;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:60px 20px;
+background:radial-gradient(circle at center,#111 0%,#000 70%);
+border-bottom:1px solid #d4af37;
+}
+.hero h2{
+color:#d4af37;
+font-size:38px;
+margin-bottom:10px;
+}
+.hero p{
+opacity:.8;
+}
+
+/* PRODUTOS */
+.produtos{
+padding:40px 20px;
+max-width:1200px;
+margin:auto;
+}
+.produtos h2{
+color:#d4af37;
+margin-bottom:25px;
+text-align:center;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+/* CARD */
+.produto{
+background:#111;
+padding:20px;
+border-radius:15px;
+text-align:center;
+border:1px solid rgba(212,175,55,.3);
+transition:.3s;
+position:relative;
+overflow:hidden;
+}
+.produto:hover{
+transform:translateY(-8px) scale(1.02);
+box-shadow:0 0 25px rgba(212,175,55,.35);
+}
+
+.produto::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(212,175,55,.4),transparent);
+transition:.6s;
+}
+.produto:hover::before{
+left:100%;
+}
+
+.nome{
+font-size:20px;
+margin-bottom:10px;
+}
+
+.preco{
+color:#d4af37;
+font-weight:700;
+margin-bottom:15px;
+}
+
+/* BOTÃO */
+button{
+background:linear-gradient(45deg,#d4af37,#b8962e);
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+transition:.25s;
+}
+button:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px rgba(212,175,55,.7);
+}
+
+/* CARRINHO LATERAL */
+.carrinho{
+position:fixed;
+right:0;
+top:0;
+height:100%;
+width:280px;
+background:#0a0a0a;
+border-left:1px solid #d4af37;
+padding:25px;
+overflow-y:auto;
+box-shadow:-5px 0 20px rgba(0,0,0,.6);
+}
+.carrinho h2{
+color:#d4af37;
+margin-top:0;
+}
+.carrinho li{
+margin:10px 0;
+padding-bottom:8px;
+border-bottom:1px solid rgba(212,175,55,.2);
+}
